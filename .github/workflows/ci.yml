@@ -5,6 +5,7 @@ on:
   pull_request:
   push:
     branches:
+      - upgrade/reliability-20261011
       - master
   workflow_dispatch:
 
@@ -27,7 +28,7 @@ jobs:
 
     steps:
       - name: Check out repository
-        uses: actions/checkout@v4
+        uses: actions/checkout@11d5960a326750d5838078e36cf38b85af677262 # v4
 
       - name: Set up build environment
         shell: bash
